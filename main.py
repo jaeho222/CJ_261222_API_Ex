@@ -3,7 +3,7 @@ import math
 from api import fetch_page
 from db import connect, save_items
 
-PARAMS = {"lDongRegnCd": "11"}  # 서울 (법정동 시도코드). areaCode=1 은 일부만 조회됨
+PARAMS = {}  # 조건 없음 -> 전국
 ROWS = 1000                     # 페이지당 건수
 
 
