@@ -1,2 +1,1 @@
-# CJ_261222_API_Ex
-CJ 부트캠프 API 연습
+https://apis.data.go.kr/B551011/KorService2
