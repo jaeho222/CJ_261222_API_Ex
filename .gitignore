@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 collector.db
+collector_nationwide.db
