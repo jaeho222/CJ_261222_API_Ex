@@ -4,7 +4,7 @@ from pathlib import Path
 from api import fetch_page
 from db import connect, save_items
 
-PARAMS = {}  # 조건 없음 -> 전국
+PARAMS = {}  # 조건 없음 -> 전국 1git
 ROWS = 1000                     # 페이지당 건수
 
 
